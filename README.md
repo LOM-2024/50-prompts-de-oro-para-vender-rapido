@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-04
+### 2026-12-05
 
-1. Vender productos digitales rápido es posible cuando tienes el mapa.
-2. El copy persuasivo es el puente entre el producto y la venta.
-3. La diferencia entre quien lanza y quien solo piensa está en los prompts que usa.
-4. Lanza hoy. Optimiza mañana. Escala después.
-5. Los mejores vendedores digitales no improvisan, usan prompts probados.
-6. El marketing orgánico funciona mejor cuando es intencional.
-7. La ventaja competitiva está en la velocidad de ejecución.
-8. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
-9. Cada día sin lanzar es una oportunidad perdida.
-10. Crear productos digitales rápidos es el juego del 2026.
-11. Lanzar imperfecto es mejor que no lanzar nunca.
-12. Lanzar en 24 horas te da feedback real del mercado.
-13. El copy que convierte se construye con los prompts correctos.
-14. Deja de esperar el momento perfecto. El momento es ahora.
-15. La velocidad sin dirección es caos; los prompts dan la dirección.
-16. Crear productos digitales rápidos es el nuevo superpoder del 2026.
-17. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
-18. Vender productos digitales rápido es cuestión de método, no de suerte.
-19. Los que lanzan rápido aprenden más rápido y ganan más rápido.
-20. Validar ideas antes de construir es la forma más inteligente de trabajar.
-21. Los mejores resultados llegan cuando combinas velocidad con método.
-22. El marketing orgánico deja de ser un misterio con los prompts correctos.
-23. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
-24. Validar ideas rápido te ahorra tiempo, dinero y frustración.
-25. Los prompts de oro eliminan el bloqueo creativo al instante.
-26. Los que usan prompts de oro avanzan mientras otros siguen investigando.
-27. Un prompt bien hecho puede valer más que un curso completo.
-28. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-29. Optimizar después de lanzar es más inteligente que perfeccionar eternamente.
-30. Los mejores productos digitales nacen de prompts bien pensados.
+1. Los prompts de oro convierten la intención en resultados.
+2. Los mejores resultados llegan cuando combinas velocidad con método.
+3. Vender productos digitales rápido es cuestión de método, no de suerte.
+4. Escalar un producto digital es más fácil cuando ya tienes tracción.
+5. El copy que convierte se puede generar sistemáticamente.
+6. Deja de esperar el momento perfecto. El momento es ahora.
+7. Escalar empieza por dominar el proceso de creación y venta rápida.
+8. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
+9. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
+10. Lanzar en 24 horas te da feedback real del mercado.
+11. Cada prompt de oro te acerca más a tu primera (o próxima) venta.
+12. Una página de ventas clara vende más que un producto perfecto pero invisible.
+13. Los que usan prompts de oro avanzan mientras otros siguen investigando.
+14. Un sistema de prompts te da consistencia cuando la motivación falla.
+15. Los prompts de oro convierten la teoría en acción inmediata.
+16. Una buena validación de idea evita meses de trabajo inútil.
+17. Crear productos digitales ya no es exclusivo de los “expertos”.
+18. Crear y vender productos digitales rápido es una habilidad entrenable.
+19. El copy que convierte se construye con los prompts correctos.
+20. Lanza hoy. Optimiza mañana. Escala después.
+21. El verdadero cuello de botella ya no es crear, es saber qué pedir.
+22. Deja de consumir y empieza a producir productos que se venden.
+23. Cada día sin lanzar es una oportunidad perdida.
+24. La diferencia entre quien lanza y quien solo piensa está en los prompts que usa.
+25. Los que lanzan rápido aprenden más rápido y ganan más rápido.
+26. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
+27. Optimizar y escalar es el resultado natural de lanzar y aprender.
+28. Validar ideas rápido te mantiene en movimiento.
+29. La ventaja competitiva está en la velocidad de ejecución.
+30. Optimizar después de lanzar es más inteligente que perfeccionar eternamente.
 
 <!-- DAILY_END -->
 
