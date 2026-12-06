@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-05
+### 2026-12-06
 
-1. Los prompts de oro convierten la intención en resultados.
-2. Los mejores resultados llegan cuando combinas velocidad con método.
-3. Vender productos digitales rápido es cuestión de método, no de suerte.
-4. Escalar un producto digital es más fácil cuando ya tienes tracción.
-5. El copy que convierte se puede generar sistemáticamente.
-6. Deja de esperar el momento perfecto. El momento es ahora.
-7. Escalar empieza por dominar el proceso de creación y venta rápida.
-8. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
-9. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
-10. Lanzar en 24 horas te da feedback real del mercado.
-11. Cada prompt de oro te acerca más a tu primera (o próxima) venta.
-12. Una página de ventas clara vende más que un producto perfecto pero invisible.
-13. Los que usan prompts de oro avanzan mientras otros siguen investigando.
-14. Un sistema de prompts te da consistencia cuando la motivación falla.
-15. Los prompts de oro convierten la teoría en acción inmediata.
-16. Una buena validación de idea evita meses de trabajo inútil.
-17. Crear productos digitales ya no es exclusivo de los “expertos”.
-18. Crear y vender productos digitales rápido es una habilidad entrenable.
-19. El copy que convierte se construye con los prompts correctos.
-20. Lanza hoy. Optimiza mañana. Escala después.
-21. El verdadero cuello de botella ya no es crear, es saber qué pedir.
-22. Deja de consumir y empieza a producir productos que se venden.
-23. Cada día sin lanzar es una oportunidad perdida.
-24. La diferencia entre quien lanza y quien solo piensa está en los prompts que usa.
-25. Los que lanzan rápido aprenden más rápido y ganan más rápido.
-26. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
-27. Optimizar y escalar es el resultado natural de lanzar y aprender.
-28. Validar ideas rápido te mantiene en movimiento.
-29. La ventaja competitiva está en la velocidad de ejecución.
-30. Optimizar después de lanzar es más inteligente que perfeccionar eternamente.
+1. El copy que convierte se construye con los prompts correctos.
+2. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
+3. El mercado no espera a que termines de perfeccionar.
+4. Deja de consumir y empieza a producir productos que se venden.
+5. Optimizar después de lanzar es más inteligente que perfeccionar eternamente.
+6. Crear productos digitales rápidos es el juego del 2026.
+7. Validar ideas antes de construir es la forma más inteligente de trabajar.
+8. Una idea validada es más valiosa que 10 ideas sin probar.
+9. Crear productos digitales ya no requiere ser programador ni diseñador.
+10. Crear el producto completo ya no tiene que tomar semanas.
+11. Optimizar y escalar es el resultado natural de lanzar y aprender.
+12. Una idea + 50 prompts de oro = producto listo para el mercado.
+13. Escalar empieza por dominar el proceso de creación y venta rápida.
+14. Un prompt bien diseñado vale más que 10 horas de escritura manual.
+15. Los 50 prompts de oro son el atajo que muchos están buscando.
+16. Vender más rápido empieza por decidir lanzar hoy.
+17. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
+18. La ventaja competitiva está en la velocidad de ejecución.
+19. La IA + prompts de oro = ventaja competitiva real.
+20. Optimizar después de tener ventas es la estrategia ganadora.
+21. Una buena validación de idea evita meses de trabajo inútil.
+22. Los prompts de oro eliminan la parálisis por análisis.
+23. El copy que convierte se puede generar sistemáticamente.
+24. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
+25. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
+26. Deja de esperar el momento perfecto. El momento es ahora.
+27. El marketing orgánico se multiplica cuando tienes claridad.
+28. Optimizar y escalar es el premio por haber lanzado.
+29. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
+30. Un sistema de prompts te da consistencia cuando la motivación falla.
 
 <!-- DAILY_END -->
 
