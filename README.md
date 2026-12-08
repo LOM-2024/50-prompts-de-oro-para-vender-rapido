@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-07
+### 2026-12-08
 
-1. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
-2. Un sistema de prompts te da consistencia cuando la motivación falla.
-3. Optimizar y escalar es el premio por haber lanzado.
-4. Crear productos digitales rápidos es el nuevo superpoder del 2026.
-5. El marketing orgánico funciona mejor cuando es intencional.
-6. Investigar el mercado ya no es aburrido ni lento con los prompts correctos.
-7. Crear el producto completo ya no tiene que tomar semanas.
-8. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
-9. Vender productos digitales rápido es cuestión de método, no de suerte.
-10. Una página de ventas persuasiva se escribe en minutos cuando usas los prompts de oro.
-11. El marketing orgánico funciona mejor cuando es sistemático.
-12. Lanzar imperfecto te da la información que necesitas para mejorar.
-13. Deja de consumir contenido y empieza a crear productos que se venden solos.
-14. Una idea validada + prompts de oro = producto listo para generar ingresos.
-15. El mercado premia a quien llega primero con una solución decente.
-16. Los 50 prompts de oro son el atajo que muchos están buscando.
-17. Validar una idea digital ya no toma meses: con los prompts adecuados toma minutos.
-18. Una idea + 50 prompts de oro = producto listo para el mercado.
-19. Vender más rápido empieza por decidir lanzar hoy.
-20. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-21. Crear y vender productos digitales rápido es una habilidad entrenable.
-22. Cada día que no lanzas es un día que alguien más puede adelantarte.
-23. Un prompt bien hecho puede valer más que un curso completo.
-24. Optimizar y escalar es el resultado natural de lanzar y aprender.
-25. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
-26. Los prompts de oro eliminan la parálisis por análisis.
-27. Deja de consumir y empieza a producir productos que se venden.
-28. Lanzar imperfecto es mejor que no lanzar nunca.
-29. Un checklist de 24 horas + 50 prompts de oro = ventaja injusta.
-30. Los que lanzan rápido aprenden más rápido y ganan más rápido.
+1. Vender productos digitales rápido es cuestión de método, no de suerte.
+2. Lanzar en 24 horas te da feedback real del mercado.
+3. Un checklist de 24 horas te obliga a enfocarte en lo esencial.
+4. Lanzar imperfecto te da la información que necesitas para mejorar.
+5. Cada prompt de oro te acerca más a tu primera (o próxima) venta.
+6. Validar ideas rápido te ahorra tiempo, dinero y frustración.
+7. Deja de consumir contenido y empieza a crear productos que se venden solos.
+8. Vender productos digitales se vuelve predecible con el sistema correcto.
+9. La IA no vende por ti, pero los prompts correctos sí te ayudan a vender.
+10. Una buena página de ventas vende mientras tú duermes.
+11. Crear productos digitales ya no requiere ser programador ni diseñador.
+12. Optimizar y escalar es el premio por haber lanzado.
+13. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
+14. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
+15. Una página de ventas persuasiva se escribe en minutos cuando usas los prompts de oro.
+16. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
+17. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
+18. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
+19. Crear productos digitales ya no es exclusivo de los “expertos”.
+20. El copy persuasivo es una habilidad que se puede potenciar con IA.
+21. Los prompts de oro convierten la intención en resultados.
+22. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+23. Escalar empieza por tener un producto que ya genera las primeras ventas.
+24. Deja de consumir y empieza a producir productos que se venden.
+25. Optimizar y escalar es el resultado natural de lanzar y aprender.
+26. Crear y vender productos digitales rápido es una habilidad entrenable.
+27. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
+28. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
+29. Escalar un producto digital empieza por optimizar lo que ya funciona.
+30. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
 
 <!-- DAILY_END -->
 
