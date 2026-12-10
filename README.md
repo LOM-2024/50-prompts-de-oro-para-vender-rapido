@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-09
+### 2026-12-10
 
-1. Un checklist de 24 horas elimina las excusas.
-2. Vender más rápido empieza por crear más rápido.
-3. Vender productos digitales rápido es cuestión de método, no de suerte.
-4. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
-5. Crear productos digitales rápidos es una habilidad que se puede sistematizar.
-6. Lanzar en 24 horas te da feedback real del mercado.
-7. Los prompts de oro convierten la intención en resultados.
-8. Escalar empieza por tener un producto que ya genera las primeras ventas.
-9. El copy que convierte se puede generar sistemáticamente.
-10. Cada prompt de oro te ahorra horas de prueba y error.
-11. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
-12. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+1. Un sistema de prompts te da consistencia cuando la motivación falla.
+2. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
+3. Los que lanzan rápido aprenden más rápido y ganan más rápido.
+4. Cada día que no lanzas es un día que alguien más puede adelantarte.
+5. Cada día sin lanzar es una oportunidad perdida.
+6. La IA + prompts de oro = ventaja competitiva real.
+7. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
+8. Vender más rápido empieza por crear más rápido.
+9. Un prompt bien diseñado vale más que 10 horas de escritura manual.
+10. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+11. Los mejores resultados llegan cuando combinas velocidad con método.
+12. Crear productos digitales rápidos es el juego del 2026.
 13. Optimizar y escalar es el premio por haber lanzado.
-14. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
-15. Una página de ventas persuasiva se escribe en minutos cuando usas los prompts de oro.
-16. El marketing orgánico se vuelve predecible con el sistema correcto.
-17. Crear el producto completo ya no tiene que tomar semanas.
-18. Los que usan prompts de oro avanzan mientras otros siguen investigando.
-19. Los 50 prompts de oro son el atajo que muchos están buscando.
-20. Lanzar imperfecto te da la información que necesitas para mejorar.
-21. El copy que genera deseo se puede crear sistemáticamente.
-22. El copy persuasivo es el puente entre el producto y la venta.
-23. Escalar un producto digital es más fácil cuando ya tienes tracción.
-24. Un checklist de 24 horas te obliga a enfocarte en lo esencial.
-25. Crear productos digitales ya no requiere ser programador ni diseñador.
-26. La IA + prompts de oro = ventaja competitiva real.
-27. Crear productos digitales rápidos es el juego del 2026.
-28. Validar ideas antes de construir es la forma más inteligente de trabajar.
-29. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
-30. El marketing orgánico deja de ser un misterio con los prompts correctos.
+14. El marketing orgánico se multiplica cuando tienes claridad.
+15. Vender productos digitales rápido es posible cuando tienes el mapa.
+16. El marketing orgánico funciona mejor cuando es sistemático.
+17. Una idea + 50 prompts de oro = producto listo para el mercado.
+18. Validar ideas rápido te ahorra tiempo, dinero y frustración.
+19. Lanza hoy. Optimiza mañana. Escala después.
+20. Escalar un producto digital es más fácil cuando ya tienes tracción.
+21. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
+22. Lanzar en 24 horas te da feedback real del mercado.
+23. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
+24. La IA potencia a quien sabe usarla con prompts precisos.
+25. Un checklist de 24 horas te obliga a enfocarte en lo esencial.
+26. Una buena página de ventas vende mientras tú duermes.
+27. Los mejores productos digitales nacen de prompts bien pensados.
+28. Los prompts de oro convierten la intención en resultados.
+29. Optimizar y escalar es el resultado natural de lanzar y aprender.
+30. Validar una idea digital ya no toma meses: con los prompts adecuados toma minutos.
 
 <!-- DAILY_END -->
 
