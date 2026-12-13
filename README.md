@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-12
+### 2026-12-13
 
-1. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-2. Deja de consumir y empieza a producir productos que se venden.
-3. Cada prompt de oro te acerca más a tu primera (o próxima) venta.
-4. Los prompts de oro convierten la teoría en acción inmediata.
-5. El marketing orgánico se vuelve predecible con el sistema correcto.
-6. Los 50 prompts de oro son el atajo que muchos están buscando.
-7. El marketing orgánico deja de ser un misterio con los prompts correctos.
-8. Escalar un producto digital empieza por optimizar lo que ya funciona.
-9. El marketing orgánico funciona mejor cuando es intencional.
-10. Escalar un producto digital es más fácil cuando ya tienes tracción.
-11. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
-12. La IA potencia a quien sabe usarla con prompts precisos.
-13. El mercado no espera a que termines de perfeccionar.
-14. Vender productos digitales rápido es posible cuando tienes el mapa.
-15. Los prompts de oro eliminan la parálisis por análisis.
-16. Crear el producto completo ya no tiene que tomar semanas.
-17. Los prompts de oro eliminan el bloqueo creativo al instante.
-18. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
-19. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
-20. La velocidad sin dirección es caos; los prompts dan la dirección.
-21. El verdadero cuello de botella ya no es crear, es saber qué pedir.
-22. Escalar empieza por dominar el proceso de creación y venta rápida.
-23. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
-24. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
-25. Validar ideas rápido te mantiene en movimiento.
-26. Escalar empieza por tener un producto que ya genera las primeras ventas.
-27. La IA no vende por ti, pero los prompts correctos sí te ayudan a vender.
-28. Una página de ventas escrita con prompts de oro convierte mejor.
-29. Los mejores resultados llegan cuando combinas velocidad con método.
-30. Los mejores productos digitales nacen de prompts bien pensados.
+1. Cada día sin lanzar es una oportunidad perdida.
+2. La velocidad sin dirección es caos; los prompts dan la dirección.
+3. Optimizar y escalar es el premio por haber lanzado.
+4. Crear y vender en el mismo ciclo es la nueva normalidad.
+5. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+6. Optimizar después de tener ventas es la estrategia ganadora.
+7. Escalar un producto digital empieza por optimizar lo que ya funciona.
+8. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
+9. El copy que genera deseo se puede crear sistemáticamente.
+10. Una buena página de ventas vende mientras tú duermes.
+11. Cada día que no lanzas es un día que alguien más puede adelantarte.
+12. Los que actúan con prompts de oro avanzan más rápido.
+13. Los 50 prompts de oro son el atajo que muchos están buscando.
+14. Deja de consumir contenido y empieza a crear productos que se venden solos.
+15. Los mejores productos digitales nacen de prompts bien pensados.
+16. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
+17. Una idea validada es más valiosa que 10 ideas sin probar.
+18. Lanza hoy. Optimiza mañana. Escala después.
+19. Vender productos digitales rápido es cuestión de método, no de suerte.
+20. Lanzar imperfecto te da la información que necesitas para mejorar.
+21. Una idea + 50 prompts de oro = producto listo para el mercado.
+22. La IA + prompts de oro = ventaja competitiva real.
+23. El verdadero poder de la IA está en los prompts diseñados para vender.
+24. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
+25. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
+26. Los que lanzan rápido aprenden más rápido y ganan más rápido.
+27. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
+28. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
+29. Una checklist de 24 horas te obliga a enfocarte.
+30. Los prompts de oro convierten la teoría en acción inmediata.
 
 <!-- DAILY_END -->
 
