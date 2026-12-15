@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-13
+### 2026-12-15
 
-1. Cada día sin lanzar es una oportunidad perdida.
-2. La velocidad sin dirección es caos; los prompts dan la dirección.
-3. Optimizar y escalar es el premio por haber lanzado.
-4. Crear y vender en el mismo ciclo es la nueva normalidad.
-5. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-6. Optimizar después de tener ventas es la estrategia ganadora.
-7. Escalar un producto digital empieza por optimizar lo que ya funciona.
-8. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
-9. El copy que genera deseo se puede crear sistemáticamente.
-10. Una buena página de ventas vende mientras tú duermes.
-11. Cada día que no lanzas es un día que alguien más puede adelantarte.
-12. Los que actúan con prompts de oro avanzan más rápido.
-13. Los 50 prompts de oro son el atajo que muchos están buscando.
-14. Deja de consumir contenido y empieza a crear productos que se venden solos.
-15. Los mejores productos digitales nacen de prompts bien pensados.
-16. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
-17. Una idea validada es más valiosa que 10 ideas sin probar.
-18. Lanza hoy. Optimiza mañana. Escala después.
-19. Vender productos digitales rápido es cuestión de método, no de suerte.
-20. Lanzar imperfecto te da la información que necesitas para mejorar.
-21. Una idea + 50 prompts de oro = producto listo para el mercado.
-22. La IA + prompts de oro = ventaja competitiva real.
-23. El verdadero poder de la IA está en los prompts diseñados para vender.
-24. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
-25. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
-26. Los que lanzan rápido aprenden más rápido y ganan más rápido.
-27. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-28. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
-29. Una checklist de 24 horas te obliga a enfocarte.
-30. Los prompts de oro convierten la teoría en acción inmediata.
+1. Un sistema de prompts te da consistencia cuando la motivación falla.
+2. Una idea validada es más valiosa que 10 ideas sin probar.
+3. Deja de consumir contenido y empieza a crear productos que se venden solos.
+4. Escalar un producto digital es más fácil cuando ya tienes tracción.
+5. Vender productos digitales rápido es posible cuando tienes el mapa.
+6. El marketing orgánico deja de ser un misterio con los prompts correctos.
+7. El marketing orgánico funciona mejor cuando es intencional.
+8. Los mejores vendedores digitales no improvisan, usan prompts probados.
+9. Vender más rápido empieza por decidir lanzar hoy.
+10. Los que actúan con prompts de oro avanzan más rápido.
+11. Crear y vender en el mismo ciclo es la nueva normalidad.
+12. Crear y vender productos digitales rápido es una habilidad entrenable.
+13. La IA + prompts de oro = ventaja competitiva real.
+14. Los que usan prompts de oro avanzan mientras otros siguen investigando.
+15. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
+16. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+17. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
+18. Los prompts de oro eliminan la parálisis por análisis.
+19. Crear productos digitales rápidos es el juego del 2026.
+20. El marketing orgánico se multiplica cuando tienes claridad.
+21. El copy persuasivo es el puente entre el producto y la venta.
+22. Vender productos digitales se vuelve predecible con el sistema correcto.
+23. Una buena validación de idea evita meses de trabajo inútil.
+24. Crear productos digitales ya no requiere ser programador ni diseñador.
+25. El verdadero cuello de botella ya no es crear, es saber qué pedir.
+26. Un prompt bien hecho puede valer más que un curso completo.
+27. Validar ideas rápido te mantiene en movimiento.
+28. El marketing orgánico funciona mejor cuando es sistemático.
+29. Cada prompt de oro te ahorra horas de prueba y error.
+30. Optimizar después de tener ventas es la estrategia ganadora.
 
 <!-- DAILY_END -->
 
