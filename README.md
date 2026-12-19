@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-18
+### 2026-12-19
 
-1. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
-2. Deja de consumir y empieza a producir productos que se venden.
-3. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
-4. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-5. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-6. Los que usan prompts de oro avanzan mientras otros siguen investigando.
-7. Validar una idea digital ya no toma meses: con los prompts adecuados toma minutos.
-8. Cada día sin lanzar es una oportunidad perdida.
-9. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
-10. El verdadero poder de la IA está en los prompts diseñados para vender.
-11. Una buena validación de idea evita meses de trabajo inútil.
-12. Lanza hoy. Optimiza mañana. Escala después.
+1. Crear productos digitales rápidos es el nuevo superpoder del 2026.
+2. Una página de ventas clara vende más que un producto perfecto pero invisible.
+3. Crear productos digitales ya no requiere ser programador ni diseñador.
+4. Validar ideas rápido te ahorra tiempo, dinero y frustración.
+5. El mercado no espera a que termines de perfeccionar.
+6. Cada día sin lanzar es una oportunidad perdida.
+7. Crear y vender productos digitales rápido es una habilidad entrenable.
+8. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
+9. Vender más rápido empieza por decidir lanzar hoy.
+10. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
+11. Deja de consumir contenido y empieza a crear productos que se venden solos.
+12. Los prompts de oro convierten la intención en resultados.
 13. Cada día que no lanzas es un día que alguien más puede adelantarte.
-14. La ventaja competitiva está en la velocidad de ejecución.
-15. Vender más rápido empieza por decidir lanzar hoy.
-16. Escalar un producto digital es más fácil cuando ya tienes tracción.
-17. Validar ideas rápido te mantiene en movimiento.
-18. La IA + prompts de oro = ventaja competitiva real.
-19. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
-20. El copy que convierte se puede generar sistemáticamente.
-21. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
-22. Una checklist de 24 horas te obliga a enfocarte.
-23. Crear productos digitales ya no es exclusivo de los “expertos”.
-24. El verdadero cuello de botella ya no es crear, es saber qué pedir.
-25. Una idea + 50 prompts de oro = producto listo para el mercado.
-26. Una página de ventas escrita con prompts de oro convierte mejor.
-27. Crear productos digitales ya no requiere ser programador ni diseñador.
-28. El copy que genera deseo se puede crear sistemáticamente.
-29. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
-30. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
+14. Los que actúan con prompts de oro avanzan más rápido.
+15. Deja de consumir y empieza a producir productos que se venden.
+16. Crear el producto completo ya no tiene que tomar semanas.
+17. Un prompt bien hecho puede valer más que un curso completo.
+18. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
+19. Una buena página de ventas vende mientras tú duermes.
+20. Una página de ventas escrita con prompts de oro convierte mejor.
+21. Una página de ventas persuasiva se escribe en minutos cuando usas los prompts de oro.
+22. Investigar el mercado ya no es aburrido ni lento con los prompts correctos.
+23. Los mejores resultados llegan cuando combinas velocidad con método.
+24. Los prompts de oro eliminan el bloqueo creativo al instante.
+25. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
+26. Crear y vender en el mismo ciclo es la nueva normalidad.
+27. Optimizar después de tener ventas es la estrategia ganadora.
+28. El marketing orgánico deja de ser un misterio con los prompts correctos.
+29. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
+30. Lanzar imperfecto te da la información que necesitas para mejorar.
 
 <!-- DAILY_END -->
 
