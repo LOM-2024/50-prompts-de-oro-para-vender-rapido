@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-23
+### 2026-12-24
 
-1. El mercado premia a quien llega primero con una solución decente.
-2. Un prompt bien hecho puede valer más que un curso completo.
-3. Cada prompt de oro te acerca más a tu primera (o próxima) venta.
-4. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
-5. El mercado no espera a que termines de perfeccionar.
-6. Los que lanzan rápido aprenden más rápido y ganan más rápido.
-7. Crear productos digitales ya no requiere ser programador ni diseñador.
-8. Deja de consumir y empieza a producir productos que se venden.
-9. Vender más rápido empieza por decidir lanzar hoy.
-10. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
-11. Vender productos digitales se vuelve predecible con el sistema correcto.
-12. Crear productos digitales rápidos es el nuevo superpoder del 2026.
-13. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
-14. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
-15. Los que actúan con prompts de oro avanzan más rápido.
-16. Lanzar imperfecto es mejor que no lanzar nunca.
-17. Validar ideas rápido te ahorra tiempo, dinero y frustración.
-18. El marketing orgánico se multiplica cuando tienes claridad.
-19. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
-20. La velocidad sin dirección es caos; los prompts dan la dirección.
-21. Escalar un producto digital es más fácil cuando ya tienes tracción.
-22. Una buena página de ventas vende mientras tú duermes.
-23. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-24. Los que usan sistemas de prompts ganan tiempo y dinero.
-25. Vender productos digitales rápido es posible cuando tienes el mapa.
-26. Los prompts de oro eliminan la parálisis por análisis.
-27. Deja de consumir contenido y empieza a crear productos que se venden solos.
-28. La diferencia entre quien lanza y quien solo piensa está en los prompts que usa.
-29. El verdadero poder de la IA está en los prompts diseñados para vender.
-30. Una checklist de 24 horas te obliga a enfocarte.
+1. Crear productos digitales rápidos es el nuevo superpoder del 2026.
+2. Deja de consumir y empieza a producir productos que se venden.
+3. Una idea + 50 prompts de oro = producto listo para el mercado.
+4. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+5. Escalar un producto digital empieza por optimizar lo que ya funciona.
+6. Crear y vender productos digitales rápido es una habilidad entrenable.
+7. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
+8. El mercado no espera a que termines de perfeccionar.
+9. Una checklist de 24 horas te obliga a enfocarte.
+10. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
+11. El marketing orgánico funciona mejor cuando es sistemático.
+12. Crear el producto completo ya no tiene que tomar semanas.
+13. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
+14. El copy que convierte se puede generar sistemáticamente.
+15. Lanza hoy. Optimiza mañana. Escala después.
+16. Los que actúan con prompts de oro avanzan más rápido.
+17. La ventaja competitiva está en la velocidad de ejecución.
+18. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
+19. Vender más rápido empieza por crear más rápido.
+20. Cada día sin lanzar es una oportunidad perdida.
+21. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
+22. Lanzar imperfecto te da la información que necesitas para mejorar.
+23. Investigar el mercado ya no es aburrido ni lento con los prompts correctos.
+24. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
+25. Los mejores resultados llegan cuando combinas velocidad con método.
+26. Un prompt bien diseñado vale más que 10 horas de escritura manual.
+27. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
+28. Una página de ventas clara vende más que un producto perfecto pero invisible.
+29. Escalar un producto digital es más fácil cuando ya tienes tracción.
+30. Una buena validación de idea evita meses de trabajo inútil.
 
 <!-- DAILY_END -->
 
