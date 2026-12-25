@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-24
+### 2026-12-25
 
-1. Crear productos digitales rápidos es el nuevo superpoder del 2026.
-2. Deja de consumir y empieza a producir productos que se venden.
-3. Una idea + 50 prompts de oro = producto listo para el mercado.
-4. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-5. Escalar un producto digital empieza por optimizar lo que ya funciona.
-6. Crear y vender productos digitales rápido es una habilidad entrenable.
-7. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
-8. El mercado no espera a que termines de perfeccionar.
-9. Una checklist de 24 horas te obliga a enfocarte.
-10. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
-11. El marketing orgánico funciona mejor cuando es sistemático.
-12. Crear el producto completo ya no tiene que tomar semanas.
-13. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
-14. El copy que convierte se puede generar sistemáticamente.
-15. Lanza hoy. Optimiza mañana. Escala después.
-16. Los que actúan con prompts de oro avanzan más rápido.
-17. La ventaja competitiva está en la velocidad de ejecución.
-18. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
-19. Vender más rápido empieza por crear más rápido.
-20. Cada día sin lanzar es una oportunidad perdida.
-21. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-22. Lanzar imperfecto te da la información que necesitas para mejorar.
-23. Investigar el mercado ya no es aburrido ni lento con los prompts correctos.
-24. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
-25. Los mejores resultados llegan cuando combinas velocidad con método.
-26. Un prompt bien diseñado vale más que 10 horas de escritura manual.
-27. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
-28. Una página de ventas clara vende más que un producto perfecto pero invisible.
-29. Escalar un producto digital es más fácil cuando ya tienes tracción.
-30. Una buena validación de idea evita meses de trabajo inútil.
+1. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
+2. El copy persuasivo es el puente entre el producto y la venta.
+3. Vender más rápido empieza por crear más rápido.
+4. Optimizar después de tener ventas es la estrategia ganadora.
+5. Una idea + 50 prompts de oro = producto listo para el mercado.
+6. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
+7. El verdadero cuello de botella ya no es crear, es saber qué pedir.
+8. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
+9. El copy que genera deseo se puede crear sistemáticamente.
+10. Los mejores resultados llegan cuando combinas velocidad con método.
+11. Crear y vender productos digitales rápido es una habilidad entrenable.
+12. Los 50 prompts de oro son el atajo que muchos están buscando.
+13. Crear productos digitales ya no es exclusivo de los “expertos”.
+14. Vender productos digitales rápido es cuestión de método, no de suerte.
+15. Los prompts de oro convierten la intención en resultados.
+16. Lanzar en 24 horas te da feedback real del mercado.
+17. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+18. Escalar empieza por tener un producto que ya genera las primeras ventas.
+19. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
+20. Crear productos digitales rápidos es el juego del 2026.
+21. Cada prompt de oro te ahorra horas de prueba y error.
+22. La ventaja competitiva está en la velocidad de ejecución.
+23. Lanzar imperfecto es mejor que no lanzar nunca.
+24. Un prompt bien hecho puede valer más que un curso completo.
+25. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
+26. Crear y vender en el mismo ciclo es la nueva normalidad.
+27. Lanza hoy. Optimiza mañana. Escala después.
+28. El marketing orgánico se vuelve predecible con el sistema correcto.
+29. Deja de consumir y empieza a producir productos que se venden.
+30. Una buena página de ventas vende mientras tú duermes.
 
 <!-- DAILY_END -->
 
