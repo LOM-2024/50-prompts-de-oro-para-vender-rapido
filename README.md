@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-25
+### 2026-12-26
 
-1. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
-2. El copy persuasivo es el puente entre el producto y la venta.
-3. Vender más rápido empieza por crear más rápido.
-4. Optimizar después de tener ventas es la estrategia ganadora.
-5. Una idea + 50 prompts de oro = producto listo para el mercado.
-6. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
-7. El verdadero cuello de botella ya no es crear, es saber qué pedir.
-8. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
-9. El copy que genera deseo se puede crear sistemáticamente.
-10. Los mejores resultados llegan cuando combinas velocidad con método.
-11. Crear y vender productos digitales rápido es una habilidad entrenable.
-12. Los 50 prompts de oro son el atajo que muchos están buscando.
-13. Crear productos digitales ya no es exclusivo de los “expertos”.
-14. Vender productos digitales rápido es cuestión de método, no de suerte.
-15. Los prompts de oro convierten la intención en resultados.
-16. Lanzar en 24 horas te da feedback real del mercado.
-17. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-18. Escalar empieza por tener un producto que ya genera las primeras ventas.
-19. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
-20. Crear productos digitales rápidos es el juego del 2026.
-21. Cada prompt de oro te ahorra horas de prueba y error.
-22. La ventaja competitiva está en la velocidad de ejecución.
-23. Lanzar imperfecto es mejor que no lanzar nunca.
-24. Un prompt bien hecho puede valer más que un curso completo.
-25. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
-26. Crear y vender en el mismo ciclo es la nueva normalidad.
-27. Lanza hoy. Optimiza mañana. Escala después.
-28. El marketing orgánico se vuelve predecible con el sistema correcto.
-29. Deja de consumir y empieza a producir productos que se venden.
-30. Una buena página de ventas vende mientras tú duermes.
+1. Lanzar en 24 horas te da feedback real del mercado.
+2. Escalar empieza por tener un producto que ya genera las primeras ventas.
+3. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
+4. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
+5. Crear el producto completo ya no tiene que tomar semanas.
+6. Los prompts de oro eliminan el bloqueo creativo al instante.
+7. Vender productos digitales rápido es posible cuando tienes el mapa.
+8. La IA no vende por ti, pero los prompts correctos sí te ayudan a vender.
+9. Optimizar después de tener ventas es la estrategia ganadora.
+10. Validar ideas rápido te mantiene en movimiento.
+11. El copy persuasivo es una habilidad que se puede potenciar con IA.
+12. Un prompt bien diseñado vale más que 10 horas de escritura manual.
+13. Escalar un producto digital empieza por optimizar lo que ya funciona.
+14. El marketing orgánico se vuelve predecible con el sistema correcto.
+15. Una buena página de ventas vende mientras tú duermes.
+16. Deja de consumir contenido y empieza a crear productos que se venden solos.
+17. Los mejores vendedores digitales no improvisan, usan prompts probados.
+18. Lanzar imperfecto es mejor que no lanzar nunca.
+19. Validar ideas antes de construir es la forma más inteligente de trabajar.
+20. Vender productos digitales se vuelve predecible con el sistema correcto.
+21. Crear productos digitales ya no requiere ser programador ni diseñador.
+22. Un sistema de prompts te da consistencia cuando la motivación falla.
+23. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
+24. El copy que genera deseo se puede crear sistemáticamente.
+25. Validar ideas rápido te ahorra tiempo, dinero y frustración.
+26. Una página de ventas persuasiva se escribe en minutos cuando usas los prompts de oro.
+27. Cada prompt de oro te ahorra horas de prueba y error.
+28. Lanza hoy. Optimiza mañana. Escala después.
+29. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
+30. La ventaja competitiva está en la velocidad de ejecución.
 
 <!-- DAILY_END -->
 
