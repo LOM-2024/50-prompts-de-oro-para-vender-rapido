@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-29
+### 2026-12-30
 
-1. El marketing orgánico se multiplica cuando tienes claridad.
-2. Validar ideas antes de construir es la forma más inteligente de trabajar.
-3. Optimizar y escalar es el premio por haber lanzado.
-4. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
-5. Cada prompt de oro te ahorra horas de prueba y error.
-6. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
-7. Optimizar después de lanzar es más inteligente que perfeccionar eternamente.
-8. Los que usan prompts de oro avanzan mientras otros siguen investigando.
-9. Los prompts de oro convierten la intención en resultados.
-10. La IA no vende por ti, pero los prompts correctos sí te ayudan a vender.
-11. Un prompt bien diseñado vale más que 10 horas de escritura manual.
-12. Lanza hoy. Optimiza mañana. Escala después.
-13. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-14. Crear y vender productos digitales rápido es una habilidad entrenable.
-15. Crear el producto completo ya no tiene que tomar semanas.
-16. Vender productos digitales rápido es posible cuando tienes el mapa.
-17. El copy que convierte se puede generar sistemáticamente.
-18. El copy persuasivo es una habilidad que se puede potenciar con IA.
-19. Un checklist de 24 horas te obliga a enfocarte en lo esencial.
-20. Los que actúan con prompts de oro avanzan más rápido.
-21. Investigar el mercado ya no es aburrido ni lento con los prompts correctos.
-22. La velocidad sin dirección es caos; los prompts dan la dirección.
-23. Deja de consumir y empieza a producir productos que se venden.
-24. Optimizar y escalar es el resultado natural de lanzar y aprender.
-25. Una página de ventas clara vende más que un producto perfecto pero invisible.
-26. El marketing orgánico funciona mejor cuando es sistemático.
-27. Una página de ventas escrita con prompts de oro convierte mejor.
-28. El mercado no espera a que termines de perfeccionar.
-29. Vender más rápido empieza por decidir lanzar hoy.
-30. Optimizar y escalar un producto digital empieza el mismo día que lo lanzas.
+1. Un checklist de 24 horas te obliga a enfocarte en lo esencial.
+2. La velocidad sin dirección es caos; los prompts dan la dirección.
+3. El verdadero cuello de botella ya no es crear, es saber qué pedir.
+4. El copy persuasivo es una habilidad que se puede potenciar con IA.
+5. El marketing orgánico funciona mejor cuando es intencional.
+6. Cada día sin lanzar es una oportunidad perdida.
+7. Escalar un producto digital empieza por optimizar lo que ya funciona.
+8. Vender más rápido empieza por decidir lanzar hoy.
+9. Los prompts de oro eliminan el bloqueo creativo al instante.
+10. Crear y vender en el mismo ciclo es la nueva normalidad.
+11. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
+12. Vender productos digitales rápido es posible cuando tienes el mapa.
+13. Cada prompt de oro te acerca más a tu primera (o próxima) venta.
+14. Lanzar imperfecto es mejor que no lanzar nunca.
+15. Validar ideas rápido te ahorra tiempo, dinero y frustración.
+16. Los mejores productos digitales nacen de prompts bien pensados.
+17. Un checklist de 24 horas + 50 prompts de oro = ventaja injusta.
+18. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
+19. Los que usan sistemas de prompts ganan tiempo y dinero.
+20. El copy persuasivo es el puente entre el producto y la venta.
+21. Escalar empieza por tener un producto que ya genera las primeras ventas.
+22. Una página de ventas persuasiva se escribe en minutos cuando usas los prompts de oro.
+23. Una página de ventas escrita con prompts de oro convierte mejor.
+24. Vender más rápido empieza por crear más rápido.
+25. El mercado no espera a que termines de perfeccionar.
+26. Una idea validada + prompts de oro = producto listo para generar ingresos.
+27. Optimizar después de tener ventas es la estrategia ganadora.
+28. Optimizar después de lanzar es más inteligente que perfeccionar eternamente.
+29. Validar ideas antes de construir es la forma más inteligente de trabajar.
+30. Los mejores vendedores digitales no improvisan, usan prompts probados.
 
 <!-- DAILY_END -->
 
