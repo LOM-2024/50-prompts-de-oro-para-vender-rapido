@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2026-12-31
+### 2027-01-01
 
-1. Vender más rápido empieza por crear más rápido.
-2. Los prompts de oro eliminan el bloqueo creativo al instante.
-3. La velocidad de lanzamiento es una de las mayores ventajas competitivas.
-4. El mercado no espera a que termines de perfeccionar.
-5. El marketing orgánico se vuelve predecible con el sistema correcto.
-6. El copy persuasivo ya no depende de inspiración, depende de buenos prompts.
-7. Un checklist de 24 horas + 50 prompts de oro = ventaja injusta.
-8. Vender productos digitales rápido es cuestión de método, no de suerte.
-9. Crear productos digitales rápidos es una habilidad que se puede sistematizar.
-10. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
-11. Los prompts de oro convierten la intención en resultados.
-12. Optimizar y escalar es el resultado natural de lanzar y aprender.
-13. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
-14. Los prompts correctos convierten ideas en productos vendibles en horas, no en semanas.
-15. Un sistema de prompts te da consistencia cuando la motivación falla.
-16. El mercado premia a quien llega primero con una solución decente.
-17. Los que actúan con prompts de oro avanzan más rápido.
-18. Vender más rápido empieza por decidir lanzar hoy.
-19. Una buena página de ventas vende mientras tú duermes.
-20. Una checklist de 24 horas te obliga a enfocarte.
-21. El marketing orgánico deja de ser lento cuando tienes los prompts correctos.
-22. La ventaja competitiva está en la velocidad de ejecución.
-23. Validar una idea digital ya no toma meses: con los prompts adecuados toma minutos.
-24. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-25. El marketing orgánico funciona mejor cuando es sistemático.
-26. Deja de consumir y empieza a producir productos que se venden.
-27. Validar ideas rápido te ahorra tiempo, dinero y frustración.
-28. Lanzar un producto digital en 24 horas ya no es un sueño: es un sistema.
-29. Una página de ventas escrita con prompts de oro convierte mejor.
-30. Escalar un producto digital es más fácil cuando ya tienes tracción.
+1. Lanzar imperfecto es mejor que no lanzar nunca.
+2. La IA + prompts de oro = ventaja competitiva real.
+3. Lanzar en 24 horas te da feedback real del mercado.
+4. Deja de consumir contenido y empieza a crear productos que se venden solos.
+5. Los prompts de oro eliminan la parálisis por análisis.
+6. Deja de consumir y empieza a producir productos que se venden.
+7. Vender productos digitales rápido es cuestión de método, no de suerte.
+8. Validar una idea digital ya no toma meses: con los prompts adecuados toma minutos.
+9. El copy que convierte se construye con los prompts correctos.
+10. Deja de esperar el momento perfecto. El momento es ahora.
+11. Vender más rápido empieza por decidir lanzar hoy.
+12. El copy que genera deseo se puede crear sistemáticamente.
+13. Vender productos digitales se vuelve predecible con el sistema correcto.
+14. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
+15. Los que lanzan rápido aprenden más rápido y ganan más rápido.
+16. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
+17. Optimizar y escalar es el resultado natural de lanzar y aprender.
+18. Los prompts de oro eliminan el bloqueo creativo al instante.
+19. Los 50 prompts de oro son el atajo que muchos están buscando.
+20. Crear productos digitales rápidos es el juego del 2026.
+21. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
+22. Los mejores vendedores digitales no improvisan, usan prompts probados.
+23. Un prompt bien diseñado vale más que 10 horas de escritura manual.
+24. Escalar empieza por dominar el proceso de creación y venta rápida.
+25. Los que actúan con prompts de oro avanzan más rápido.
+26. Una buena validación de idea evita meses de trabajo inútil.
+27. Crear y vender en el mismo ciclo es la nueva normalidad.
+28. Lanzar imperfecto te da la información que necesitas para mejorar.
+29. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+30. El marketing orgánico se multiplica cuando tienes claridad.
 
 <!-- DAILY_END -->
 
