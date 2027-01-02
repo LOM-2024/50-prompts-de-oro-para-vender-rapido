@@ -39,38 +39,38 @@ Los prompts están organizados en **5 bloques estratégicos**:
 ## Frases del día
 
 <!-- DAILY_START -->
-### 2027-01-01
+### 2027-01-02
 
-1. Lanzar imperfecto es mejor que no lanzar nunca.
-2. La IA + prompts de oro = ventaja competitiva real.
-3. Lanzar en 24 horas te da feedback real del mercado.
-4. Deja de consumir contenido y empieza a crear productos que se venden solos.
-5. Los prompts de oro eliminan la parálisis por análisis.
-6. Deja de consumir y empieza a producir productos que se venden.
-7. Vender productos digitales rápido es cuestión de método, no de suerte.
-8. Validar una idea digital ya no toma meses: con los prompts adecuados toma minutos.
-9. El copy que convierte se construye con los prompts correctos.
-10. Deja de esperar el momento perfecto. El momento es ahora.
-11. Vender más rápido empieza por decidir lanzar hoy.
-12. El copy que genera deseo se puede crear sistemáticamente.
-13. Vender productos digitales se vuelve predecible con el sistema correcto.
-14. Los prompts de oro son el atajo legítimo hacia las ventas rápidas.
-15. Los que lanzan rápido aprenden más rápido y ganan más rápido.
-16. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
-17. Optimizar y escalar es el resultado natural de lanzar y aprender.
-18. Los prompts de oro eliminan el bloqueo creativo al instante.
-19. Los 50 prompts de oro son el atajo que muchos están buscando.
-20. Crear productos digitales rápidos es el juego del 2026.
-21. Deja de planear el plan perfecto y lanza con lo que tienes hoy.
-22. Los mejores vendedores digitales no improvisan, usan prompts probados.
-23. Un prompt bien diseñado vale más que 10 horas de escritura manual.
-24. Escalar empieza por dominar el proceso de creación y venta rápida.
-25. Los que actúan con prompts de oro avanzan más rápido.
-26. Una buena validación de idea evita meses de trabajo inútil.
-27. Crear y vender en el mismo ciclo es la nueva normalidad.
-28. Lanzar imperfecto te da la información que necesitas para mejorar.
-29. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
-30. El marketing orgánico se multiplica cuando tienes claridad.
+1. Los mejores resultados llegan cuando combinas velocidad con método.
+2. Cada día sin lanzar es una oportunidad perdida.
+3. Deja de esperar el momento perfecto. El momento es ahora.
+4. Crear el producto completo es solo el primer paso; venderlo rápido es el verdadero juego.
+5. Los prompts de oro convierten la teoría en acción inmediata.
+6. Lanzar imperfecto te da la información que necesitas para mejorar.
+7. Los prompts de oro eliminan la parálisis por análisis.
+8. Crear, empaquetar y vender en el mismo día es posible con el sistema correcto.
+9. Una página de ventas clara vende más que un producto perfecto pero invisible.
+10. La IA + prompts de oro = ventaja competitiva real.
+11. El copy que convierte se puede generar sistemáticamente.
+12. Deja de reinventar la rueda: usa prompts que ya saben cómo vender.
+13. Los prompts de oro eliminan el bloqueo creativo al instante.
+14. La velocidad de lanzamiento separa a los que ganan de los que solo sueñan.
+15. Los prompts de oro te dan claridad cuando otros solo tienen confusión.
+16. Una idea validada es más valiosa que 10 ideas sin probar.
+17. Crear productos digitales rápidos es una habilidad que se puede sistematizar.
+18. El marketing orgánico se acelera cuando sabes exactamente qué pedir.
+19. El marketing orgánico funciona mejor cuando es sistemático.
+20. Deja de consumir contenido y empieza a crear productos que se venden solos.
+21. Una buena validación de idea evita meses de trabajo inútil.
+22. Crear productos digitales rápidos es el nuevo superpoder del 2026.
+23. Los prompts de oro te dan estructura cuando otros solo tienen ideas sueltas.
+24. Optimizar después de tener ventas es la estrategia ganadora.
+25. El copy que genera deseo se puede crear sistemáticamente.
+26. El marketing orgánico funciona mejor cuando es intencional.
+27. Los mejores productos digitales nacen de prompts bien pensados.
+28. El verdadero poder de la IA está en los prompts diseñados para vender.
+29. La IA no vende por ti, pero los prompts correctos sí te ayudan a vender.
+30. El mercado no espera a que termines de perfeccionar.
 
 <!-- DAILY_END -->
 
